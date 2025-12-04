@@ -1,0 +1,55 @@
+ICCNumber: "P25"
+
+mapName: TEST
+
+seed: 432807432
+
+startingCords: [0, 0, 0]
+borderRadius: 750
+
+world: "world"
+
+compCoins:
+  - 50
+  - 40
+  - 30
+  - 20
+  - 10
+  - 5
+  - 5
+  - 5
+  - 5
+  - 5
+
+firstFourLines: 200
+other8Lines: 100
+
+red-team-members:
+  - ''
+
+orange-team-members:
+  - ''
+
+yellow-team-members:
+  - ''
+
+lime-team-members:
+  - Rittly
+
+green-team-members:
+  - ''
+
+cyan-team-members:
+  - ''
+
+aqua-team-members:
+  - ''
+
+blue-team-members:
+  - Minuskin
+
+purple-team-members:
+  - ''
+
+pink-team-members:
+  - ''

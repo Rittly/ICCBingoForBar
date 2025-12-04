@@ -1,0 +1,50 @@
+name: ICCBingo
+version: '${project.version}'
+main: me.rittly.iccbingo.ICCBingo
+api-version: '1.21'
+commands:
+  setseed:
+    permission: plugin.wild
+  bingoboard:
+    permission: plugin.wild
+  checkmark:
+    permission: plugin.wild
+  percentcomplete:
+    permission: plugin.wild
+  editboard:
+    permission: plugin.wild
+  team:
+    permission: plugin.wild
+  start:
+    permission: plugin.wild
+  readycheck:
+    permission: plugin.wild
+  setstartingcords:
+    permission: plugin.wild
+  skipintro:
+    permission: plugin.wild
+  skipgame:
+    permission: plugin.wild
+  setborderradius:
+    permission: plugin.wild
+  sendscores:
+    permission: plugin.wild
+  giveitems:
+    permission: plugin.wild
+  pause:
+    permission: plugin.wild
+  respondNoReadyCheck:
+  respondYesReadyCheck:
+  bingoteleport:
+  bingospawn:
+
+permissions:
+  plugin.wild:
+    default: op
+
+load: STARTUP
+
+depend:
+  - packetevents
+  - TAB
+  - NoxesiumUtils
